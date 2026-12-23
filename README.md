@@ -6,7 +6,9 @@ Three buttons, a handful of resistors and a TM4C1294XL that plays a sine wave th
 
 [Watch the demo video](3%20Notes%20DAC%20Piano%20(1).mp4)
 
-![The circuit on a breadboard](https://github.com/user-attachments/assets/3871d191-b5ab-456a-bae0-855eff9a8801)
+![Schematic of the resistor ladder](https://github.com/user-attachments/assets/3871d191-b5ab-456a-bae0-855eff9a8801)
+
+The drawing uses 22k and 11k. I built it with 30k and 15k. Only the 2 to 1 ratio matters.
 
 ## How it works
 
